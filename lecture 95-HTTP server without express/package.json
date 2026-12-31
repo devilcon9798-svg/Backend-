@@ -1,0 +1,15 @@
+{
+  "name": "http-server-without-express",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch main.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Vandana Bharti",
+  "license": "ISC",
+  "type": "module"
+}
